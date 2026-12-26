@@ -1,5 +1,3 @@
-extern crate leptess;
-
 use leptess::leptonica;
 use std::path::Path;
 

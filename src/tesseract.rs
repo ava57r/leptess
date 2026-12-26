@@ -4,15 +4,14 @@ use crate::leptonica::BoxGeometry;
 
 use super::leptonica;
 use std::os::raw::c_int;
-use thiserror;
 
 use std::ffi::{CStr, CString};
 
-pub use capi::kMaxCredibleResolution as MAX_CREDIBLE_RESOLUTION;
-pub use capi::kMinCredibleResolution as MIN_CREDIBLE_RESOLUTION;
-use capi::{TessPageIteratorLevel, TessPageIteratorLevel_RIL_BLOCK};
+pub use crate::capi::kMaxCredibleResolution as MAX_CREDIBLE_RESOLUTION;
+pub use crate::capi::kMinCredibleResolution as MIN_CREDIBLE_RESOLUTION;
+use crate::capi::{TessPageIteratorLevel, TessPageIteratorLevel_RIL_BLOCK};
 
-pub use capi::TessPageSegMode;
+pub use crate::capi::TessPageSegMode;
 
 #[derive(thiserror::Error, Debug, PartialEq)]
 #[error("TessInitError{{{}}}", .code)]

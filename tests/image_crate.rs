@@ -1,6 +1,3 @@
-extern crate image;
-extern crate leptess;
-
 use std::io::Cursor;
 
 use leptess::LepTess;

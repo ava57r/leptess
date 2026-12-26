@@ -1,6 +1,7 @@
 [package]
 name = "leptess"
 version = "0.16.0"
+edition = "2024"
 authors = ["QP Hou <dave2008713@gmail.com>", "Chris Couzens <ccouzens@gmail.com>"]
 description = "Productive Rust binding for Tesseract and Leptonica."
 homepage = "https://github.com/houqp/leptess"
@@ -11,8 +12,8 @@ license = "MIT"
 documentation = "https://houqp.github.io/leptess/leptess/index.html"
 
 [dependencies]
-tesseract-plumbing = "~0.12"
-thiserror = "1"
+tesseract-plumbing = "~0.14"
+thiserror = "2"
 
 [dev-dependencies]
 image = "0.25"

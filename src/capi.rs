@@ -1,4 +1,2 @@
-extern crate tesseract_plumbing;
-
-pub use self::tesseract_plumbing::leptonica_sys::*;
-pub use self::tesseract_plumbing::tesseract_sys::*;
+pub use tesseract_plumbing::leptonica_sys::*;
+pub use tesseract_plumbing::tesseract_sys::*;

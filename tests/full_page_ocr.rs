@@ -1,10 +1,8 @@
-extern crate leptess;
-extern crate regex;
-
 use leptess::capi::{TessPageSegMode_PSM_SINGLE_LINE, TessPageSegMode_PSM_SINGLE_WORD};
 use leptess::{
+    LepTess, Variable,
     leptonica::{self, BoxGeometry},
-    tesseract, LepTess, Variable,
+    tesseract,
 };
 use regex::Regex;
 use std::path::Path;
@@ -194,7 +192,8 @@ fn test_low_lvl_invalid_data_path() {
 #[cfg(not(windows))]
 #[test]
 fn test_low_lvl_read_data_path_from_env() {
-    std::env::set_var("TESSDATA_PREFIX", "./tests/tessdata");
+    // SAFETY: No other test reads TESSDATA_PREFIX.
+    unsafe { std::env::set_var("TESSDATA_PREFIX", "./tests/tessdata") };
     tesseract::TessApi::new(None, "eng").unwrap();
 }
 

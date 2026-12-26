@@ -43,8 +43,6 @@
 //! sudo apt-get install tesseract-ocr-eng
 //! ```
 
-extern crate thiserror;
-
 pub mod capi;
 pub mod leptonica;
 pub mod tesseract;

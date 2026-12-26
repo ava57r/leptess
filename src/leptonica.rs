@@ -1,13 +1,11 @@
 //! Low level wrapper for Leptonica C API
-extern crate tesseract_plumbing;
 
 use std::convert::TryInto;
 use std::ffi::CString;
 use std::fmt::Debug;
 use std::path::Path;
 
-use self::tesseract_plumbing::leptonica_plumbing;
-use thiserror;
+use tesseract_plumbing::leptonica_plumbing;
 
 pub struct Pix {
     pub raw: leptonica_plumbing::memory::RefCounted<leptonica_plumbing::Pix>,
