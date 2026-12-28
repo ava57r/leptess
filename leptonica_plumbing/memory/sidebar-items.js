@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"struct":["BorrowedFrom","RefCounted","RefCountedExclusive"],"trait":["LeptonicaClone","LeptonicaDestroy"]};

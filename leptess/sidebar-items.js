@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["Variable"],"mod":["capi","leptonica","tesseract"],"struct":["LepTess"],"type":["TessPageSegMode"]};

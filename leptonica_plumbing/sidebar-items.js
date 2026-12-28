@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["PixReadMemError"],"fn":["get_imagelib_versions","get_version"],"mod":["memory"],"struct":["Box","BoxCreateValidError","Boxa","Pix","PixReadError","Pixa","Str"]};
